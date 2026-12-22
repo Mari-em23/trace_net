@@ -90,4 +90,4 @@ Wrong record type. Record types are :
     elif len(sys.argv) == 2:
         resolve(sys.argv[1], 'A')
     else:
-        print("Please write the domain and record type (optional, A by default). eg. python script_trace_net.py google.com AAAA")
+        print("Please write the domain and record type (optional, A by default). eg. python dns_inspector.py google.com AAAA")
